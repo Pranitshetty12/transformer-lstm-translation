@@ -1,0 +1,32 @@
+[
+  {
+    "source": "In short, I took all possible caution to preserve my effects and to keep up my plantation.",
+    "reference": "In somma, io presi ogni possibile cautela per salvare i miei averi, e per mantenere in ordine il mio podere.",
+    "transformer": "Ei, non non non non non non non non non non non non non non non non non non non non non non non non non non non non non non non non non non non non non si ungere.",
+    "lstm": "Che, e che non la ta, e che la la ta, e che la la ta, e che la la ta, e che la la ta, e che la la ta, e che la la ta, e che la la ta, e che la la"
+  },
+  {
+    "source": "Have you seen them?'",
+    "reference": "Li avete visti?",
+    "transformer": "E non non non non non non non non non non non non non non non non non non non non non non non?",
+    "lstm": "Che che che?"
+  },
+  {
+    "source": "The two friends were silent all the way.",
+    "reference": "Per tutta la strada gli amici tacquero.",
+    "transformer": "Ella non non non si si un un’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’’",
+    "lstm": "Il non la vò di un."
+  },
+  {
+    "source": "'It is more showy.",
+    "reference": "— È più bello.",
+    "transformer": "— Che cosa non non non non non non non non non non non non non non non non non non.",
+    "lstm": "— Sì, non l’è."
+  },
+  {
+    "source": "\"Don't stop,\" you roar.",
+    "reference": "— Non vi fermate — gridate.",
+    "transformer": "— Che cosa è è è è è è.",
+    "lstm": "— Che che non si che non la mia."
+  }
+]

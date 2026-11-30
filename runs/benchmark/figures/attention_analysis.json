@@ -1,0 +1,178 @@
+{
+  "source": "Have you seen them?'",
+  "reference": "Li avete visti?",
+  "generated": "E non non non non non non non non non non non non non non non non non non non non non non non?",
+  "checkpoint": "runs\\benchmark\\transformer_seed11.pt",
+  "mode": "teacher-forced reference attention; probabilities before dropout",
+  "interpretation": "Entropy measures concentration, not causal explanation or translation correctness.",
+  "statistics": [
+    {
+      "attention": "encoder",
+      "layer": 1,
+      "head": 1,
+      "mean_entropy_nats": 1.8040966987609863,
+      "mean_peak_weight": 0.3684358298778534
+    },
+    {
+      "attention": "encoder",
+      "layer": 1,
+      "head": 2,
+      "mean_entropy_nats": 1.1730272769927979,
+      "mean_peak_weight": 0.6009535193443298
+    },
+    {
+      "attention": "encoder",
+      "layer": 1,
+      "head": 3,
+      "mean_entropy_nats": 1.5594475269317627,
+      "mean_peak_weight": 0.4451790452003479
+    },
+    {
+      "attention": "encoder",
+      "layer": 1,
+      "head": 4,
+      "mean_entropy_nats": 1.113219141960144,
+      "mean_peak_weight": 0.6768487691879272
+    },
+    {
+      "attention": "encoder",
+      "layer": 2,
+      "head": 1,
+      "mean_entropy_nats": 1.427622675895691,
+      "mean_peak_weight": 0.4656226933002472
+    },
+    {
+      "attention": "encoder",
+      "layer": 2,
+      "head": 2,
+      "mean_entropy_nats": 2.0585784912109375,
+      "mean_peak_weight": 0.23193205893039703
+    },
+    {
+      "attention": "encoder",
+      "layer": 2,
+      "head": 3,
+      "mean_entropy_nats": 1.7824311256408691,
+      "mean_peak_weight": 0.3876180648803711
+    },
+    {
+      "attention": "encoder",
+      "layer": 2,
+      "head": 4,
+      "mean_entropy_nats": 1.504766583442688,
+      "mean_peak_weight": 0.42016837000846863
+    },
+    {
+      "attention": "decoder",
+      "layer": 1,
+      "head": 1,
+      "mean_entropy_nats": 1.019148349761963,
+      "mean_peak_weight": 0.574447512626648
+    },
+    {
+      "attention": "decoder",
+      "layer": 1,
+      "head": 2,
+      "mean_entropy_nats": 0.9016057252883911,
+      "mean_peak_weight": 0.6601331830024719
+    },
+    {
+      "attention": "decoder",
+      "layer": 1,
+      "head": 3,
+      "mean_entropy_nats": 1.0822150707244873,
+      "mean_peak_weight": 0.5465012788772583
+    },
+    {
+      "attention": "decoder",
+      "layer": 1,
+      "head": 4,
+      "mean_entropy_nats": 1.0262073278427124,
+      "mean_peak_weight": 0.5691423416137695
+    },
+    {
+      "attention": "decoder",
+      "layer": 2,
+      "head": 1,
+      "mean_entropy_nats": 0.7276637554168701,
+      "mean_peak_weight": 0.7144069075584412
+    },
+    {
+      "attention": "decoder",
+      "layer": 2,
+      "head": 2,
+      "mean_entropy_nats": 0.3456069827079773,
+      "mean_peak_weight": 0.8745281100273132
+    },
+    {
+      "attention": "decoder",
+      "layer": 2,
+      "head": 3,
+      "mean_entropy_nats": 0.7711986899375916,
+      "mean_peak_weight": 0.7126451730728149
+    },
+    {
+      "attention": "decoder",
+      "layer": 2,
+      "head": 4,
+      "mean_entropy_nats": 0.5327620506286621,
+      "mean_peak_weight": 0.7856970429420471
+    },
+    {
+      "attention": "cross",
+      "layer": 1,
+      "head": 1,
+      "mean_entropy_nats": 2.1516666412353516,
+      "mean_peak_weight": 0.1657579094171524
+    },
+    {
+      "attention": "cross",
+      "layer": 1,
+      "head": 2,
+      "mean_entropy_nats": 2.110607147216797,
+      "mean_peak_weight": 0.1835167109966278
+    },
+    {
+      "attention": "cross",
+      "layer": 1,
+      "head": 3,
+      "mean_entropy_nats": 2.0717639923095703,
+      "mean_peak_weight": 0.23334652185440063
+    },
+    {
+      "attention": "cross",
+      "layer": 1,
+      "head": 4,
+      "mean_entropy_nats": 2.12397837638855,
+      "mean_peak_weight": 0.1744171380996704
+    },
+    {
+      "attention": "cross",
+      "layer": 2,
+      "head": 1,
+      "mean_entropy_nats": 2.13413667678833,
+      "mean_peak_weight": 0.16637904942035675
+    },
+    {
+      "attention": "cross",
+      "layer": 2,
+      "head": 2,
+      "mean_entropy_nats": 2.064791202545166,
+      "mean_peak_weight": 0.219597727060318
+    },
+    {
+      "attention": "cross",
+      "layer": 2,
+      "head": 3,
+      "mean_entropy_nats": 2.1380155086517334,
+      "mean_peak_weight": 0.16730183362960815
+    },
+    {
+      "attention": "cross",
+      "layer": 2,
+      "head": 4,
+      "mean_entropy_nats": 2.0421533584594727,
+      "mean_peak_weight": 0.2247990220785141
+    }
+  ]
+}

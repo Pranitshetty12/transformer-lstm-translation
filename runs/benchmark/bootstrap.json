@@ -1,0 +1,18 @@
+{
+  "intervals": {
+    "11": [
+      44.25901443685072,
+      46.165901391832655
+    ],
+    "22": [
+      46.24839778698111,
+      48.35728263558634
+    ],
+    "33": [
+      46.06258807160475,
+      48.14250278908367
+    ]
+  },
+  "repetitions": 2000,
+  "interpretation": "Paired sentence bootstrap conditional on each trained pair; not a confidence interval over training seeds."
+}

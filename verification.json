@@ -1,0 +1,26 @@
+{
+  "unit_tests_passed": 13,
+  "unit_tests_failed": 0,
+  "paper_base_forward": {
+    "encoder_layers": 6,
+    "decoder_layers": 6,
+    "dim": 512,
+    "heads": 8,
+    "ff": 2048,
+    "finite_output": true
+  },
+  "checkpoint_metadata": "All six signatures updated to include the gradient clipping setting; model tensors verified unchanged.",
+  "checkpoint_resume_test": "Interrupted and uninterrupted training produce identical weights and histories.",
+  "training": "Three seeds, both models, 600 updates each; exact token schedule matching asserted.",
+  "source_sha256": {
+    "compare.py": "0fcbc33322ef0c687fccbdb7462b5e0fae1774fb6a3e3fe171f2c5c938e3f9e5",
+    "data.py": "8f881de4e5faee52dbfd22164c88944607cad55a91b549d64230b709d3bca0b8",
+    "model.py": "8fcdb0088b937a5d8049e42a553f8f458fbf6ec1bd9e9be01c024e864dca561f",
+    "report.py": "14c1287f03f1a35d07e2b959c4e9b0b917babd7c13088eab845cd0ed05608d03",
+    "test_project.py": "528820ab7872b5b2a607a373ff39abcb767941606ccb204ba274e695a1a0a383",
+    "translate.py": "f67803f1e61297e2799ea91f8eb47ae244ed59b189e7c0bfe8e2875d47cc573a",
+    "visualize.py": "9529429c93d47201917e76cc60f4d2da923c535e70acf5b0f1e398c9ee47b0b4"
+  },
+  "report_local_links": "all resolve",
+  "visual_review": "attention maps and learning curves inspected"
+}
